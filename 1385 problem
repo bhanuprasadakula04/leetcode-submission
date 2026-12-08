@@ -1,0 +1,11 @@
+class Solution:
+    def findTheDistanceValue(self, arr1: list[int], arr2: list[int], d: int) -> int:
+        arr2.sort()
+        count=0
+        for i in arr1:
+            nearest= min(arr2, key=lambda x: abs(i - x))
+            if abs(i-nearest)>d:
+                count+=1
+        return count
+
+
