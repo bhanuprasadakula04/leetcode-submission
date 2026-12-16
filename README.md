@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0021-merge-two-sorted-lists) |
 | [0326-power-of-three](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0342-power-of-four) |
 ## Dynamic Programming
@@ -417,5 +418,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0021-merge-two-sorted-lists) |
 | [0160-intersection-of-two-linked-lists](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0160-intersection-of-two-linked-lists) |
 <!---LeetCode Topics End-->
