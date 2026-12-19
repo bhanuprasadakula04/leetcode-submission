@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0229-majority-element-ii) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0005-longest-palindromic-substring) |
 | [0018-4sum](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0018-4sum) |
 | [0141-linked-list-cycle](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0287-find-the-duplicate-number) |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0142-linked-list-cycle-ii) |
 | [0287-find-the-duplicate-number](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0287-find-the-duplicate-number) |
 ## Monotonic Stack
 |  |
@@ -427,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0206-reverse-linked-list) |
