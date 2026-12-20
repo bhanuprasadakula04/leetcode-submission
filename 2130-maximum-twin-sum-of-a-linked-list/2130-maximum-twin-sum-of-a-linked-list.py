@@ -5,21 +5,16 @@
 #         self.next = next
 class Solution:
     def pairSum(self, head: ListNode | None) -> int:
-        slow=head
-        fast=head
-        while fast!=None and fast.next!=None:
-            slow=slow.next
-            fast=fast.next.next
-        prev=None
-        while slow!=None:
-            next=slow.next
-
-            slow.next=prev
-            prev=slow
-            slow=next
+        arr=[]
+        curr=head
+        while curr:
+            arr.append(curr.val)
+            curr=curr.next
         ans=0
-        while prev!=None:
-            ans=max(ans,head.val+prev.val)
-            head=head.next
-            prev=prev.next
+        i=0
+        j=len(arr)-1
+        while i<j:
+            ans=max(ans,arr[i]+arr[j])
+            i+=1
+            j-=1
         return ans
