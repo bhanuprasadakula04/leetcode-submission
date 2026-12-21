@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0645-set-mismatch](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0645-set-mismatch) |
 | [0705-design-hashset](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0706-design-hashmap) |
 | [0771-jewels-and-stones](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0771-jewels-and-stones) |
 | [0819-most-common-word](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0819-most-common-word) |
 | [0859-buddy-strings](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0859-buddy-strings) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0682-baseball-game) |
 | [0705-design-hashset](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0706-design-hashmap) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0819-most-common-word](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0819-most-common-word) |
 | [0875-koko-eating-bananas](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0875-koko-eating-bananas) |
@@ -420,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0232-implement-queue-using-stacks) |
 | [0705-design-hashset](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0706-design-hashmap) |
 ## Timsort
 |  |
 | ------- |
@@ -450,10 +453,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0328-odd-even-linked-list) |
 | [0705-design-hashset](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0876-middle-of-the-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Hash Function
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
