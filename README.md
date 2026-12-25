@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0342-power-of-four) |
 | [1512-number-of-good-pairs](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/1512-number-of-good-pairs) |
@@ -476,4 +477,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0148-sort-list) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
