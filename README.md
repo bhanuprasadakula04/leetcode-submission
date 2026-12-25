@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0018-4sum) |
+| [0148-sort-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0148-sort-list) |
 | [0179-largest-number](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0179-largest-number) |
 | [0229-majority-element-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0347-top-k-frequent-elements) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0141-linked-list-cycle](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0234-palindrome-linked-list) |
@@ -326,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0148-sort-list) |
 | [0347-top-k-frequent-elements](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
 |  |
@@ -453,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0206-reverse-linked-list) |
@@ -468,4 +472,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0706-design-hashmap) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
