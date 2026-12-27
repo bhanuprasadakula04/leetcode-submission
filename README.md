@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0682-baseball-game) |
 | [0705-design-hashset](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0706-design-hashmap) |
+| [0739-daily-temperatures](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0819-most-common-word](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0819-most-common-word) |
 | [0875-koko-eating-bananas](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0875-koko-eating-bananas) |
@@ -363,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0844-backspace-string-compare) |
 | [0907-sum-of-subarray-minimums](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0907-sum-of-subarray-minimums) |
 | [1021-remove-outermost-parentheses](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/1021-remove-outermost-parentheses) |
@@ -434,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0907-sum-of-subarray-minimums) |
 | [2487-remove-nodes-from-linked-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2487-remove-nodes-from-linked-list) |
 ## Design
