@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2085-count-common-words-with-one-occurrence](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/3174-clear-digits) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2000-reverse-prefix-of-word) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2487-remove-nodes-from-linked-list) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/3174-clear-digits) |
 ## Bracket Sequences
 |  |
@@ -422,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/0844-backspace-string-compare) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/bhanuprasadakula04/leetcode-submission/tree/master/3360-stone-removal-game) |
 ## Number Theory
